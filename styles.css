@@ -97,15 +97,15 @@ a:hover { text-decoration: underline; }
   letter-spacing: -0.01em;
 }
 
-.section { margin-top: 36px; }
+.section { margin-top: 44px; }
+.section:first-of-type { margin-top: 40px; }
 
 .section h3 {
-  margin: 0 0 12px;
-  font-size: 12.5px;
+  margin: 0 0 16px;
+  font-size: 21px;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--faint);
+  letter-spacing: -0.01em;
+  color: var(--text);
 }
 
 .entry { margin: 0 0 22px; }
@@ -114,37 +114,44 @@ a:hover { text-decoration: underline; }
 .title-row { font-size: 18px; }
 
 .title {
-  font-weight: 500;
-  color: var(--text);
+  font-weight: 600;
+  color: var(--link);
+  text-decoration: none;
+}
+.title:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.title-plain { font-weight: 600; }
+
+.detail { color: var(--muted); }
+.coauthor {
+  color: inherit;
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
 }
-.title:hover { color: var(--link); }
-
-.title-plain { font-weight: 500; }
-
-.detail { color: var(--muted); }
+.coauthor:hover { color: var(--link); }
+.detail .sep { color: var(--faint); margin: 0 8px; }
 
 .status { color: var(--muted); font-size: 16px; }
 .status em { font-style: italic; }
+.status strong { color: var(--text); font-weight: 600; }
 .status .sep { color: var(--faint); margin: 0 6px; }
 
-/* The small "abstract" button next to each title */
+/* The small "+ Abstract" button under each paper */
+.abstract-row { margin-top: 6px !important; }
+
 .abstract-toggle {
-  margin-left: 8px;
-  padding: 1px 10px;
+  padding: 0 9px;
   font: inherit;
   font-size: 13px;
-  line-height: 1.6;
-  color: var(--text);
+  line-height: 1.75;
+  color: var(--muted);
   background: #fff;
   border: 1px solid var(--pill);
-  border-radius: 999px;
+  border-radius: 4px;
   cursor: pointer;
-  vertical-align: 2px;
 }
-.abstract-toggle:hover { border-color: var(--muted); }
+.abstract-toggle:hover { color: var(--text); border-color: var(--muted); }
 .abstract-toggle[aria-expanded="true"] { background: #f2f3f5; }
 
 .abstract {

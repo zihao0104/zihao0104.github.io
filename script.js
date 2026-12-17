@@ -5,5 +5,6 @@ document.querySelectorAll(".abstract-toggle").forEach(function (button) {
     var open = button.getAttribute("aria-expanded") === "true";
     button.setAttribute("aria-expanded", String(!open));
     abstract.hidden = open;
+    button.textContent = open ? "+ Abstract" : "− Abstract";
   });
 });
